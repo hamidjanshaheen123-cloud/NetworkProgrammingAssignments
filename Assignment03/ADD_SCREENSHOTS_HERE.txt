@@ -1,0 +1,1 @@
+Add DNSResolver_Output.png and DNSResolver_Error.png.
